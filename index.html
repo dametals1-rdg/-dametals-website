@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="D.A.Metals is a Jamnagar, Gujarat based manufacturer of custom sheet metal components, press-formed parts, brackets, clips, clamps, washers and electrical terminals.">
+  <meta name="theme-color" content="#101d2a">
+  <title>D.A.Metals | Sheet Metal Components Manufacturer</title>
+  <style>
+    :root {
+      --navy:#101d2a; --navy2:#172b3c; --steel:#aebbc5; --gold:#d6a85f;
+      --ink:#1b2833; --muted:#63717d; --paper:#f4f6f7; --white:#fff;
+      --line:#dce2e6; --green:#1d765b; --max:1160px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{color:inherit}
+    .wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    .topbar{background:#0b1520;color:#d7e0e6;font-size:13px}
+    .topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 0;flex-wrap:wrap}
+    header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid #ffffff18}
+    nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+    .mark{width:42px;height:42px;border:1px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-weight:900;font-size:22px;clip-path:polygon(0 0,100% 0,100% 78%,78% 100%,0 100%)}
+    .brand strong{display:block;letter-spacing:2px;font-size:17px;line-height:1.1}
+    .brand small{display:block;color:#bdc8d0;font-size:10px;letter-spacing:2px;margin-top:5px}
+    .navlinks{display:flex;align-items:center;gap:24px}
+    .navlinks a{color:#e7edf1;text-decoration:none;font-size:13px}
+    .navlinks a:hover{color:var(--gold)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--gold);color:#15212b!important;padding:12px 18px;border-radius:3px;text-decoration:none;font-weight:800;font-size:13px;border:0;cursor:pointer}
+    .btn.outline{background:transparent;border:1px solid #ffffff70;color:#fff!important}
+    .menu{display:none;background:none;border:1px solid #ffffff55;color:#fff;padding:8px 11px;border-radius:3px}
+    .hero{background:linear-gradient(115deg,#101d2a 0%,#172e40 62%,#203b4e 100%);color:#fff;position:relative;overflow:hidden}
+    .hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 38px,#ffffff08 39px 40px);mask-image:linear-gradient(90deg,transparent,#000)}
+    .hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center;padding:88px 0 94px}
+    .eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:2.3px;text-transform:uppercase}
+    h1{font-size:clamp(38px,5.4vw,66px);line-height:1.06;letter-spacing:-2px;margin:17px 0 20px;max-width:720px}
+    .hero p{font-size:17px;color:#d3dde4;max-width:620px;margin:0 0 28px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .hero-note{font-size:12px;color:#b7c4cd;margin-top:20px}
+    .hero-art{min-height:365px;position:relative;display:grid;place-items:center}
+    .metal-card{width:min(100%,440px);height:315px;border:1px solid #ffffff35;background:linear-gradient(145deg,#ffffff12,#ffffff03);position:relative;overflow:hidden;box-shadow:0 28px 70px #0005}
+    .metal-card:before{content:"";position:absolute;width:260px;height:260px;border:22px solid #aab8c2;left:50%;top:50%;transform:translate(-50%,-50%) rotate(18deg);box-shadow:inset 0 0 0 10px #263c4c,0 0 0 1px #fff}
+    .metal-card:after{content:"";position:absolute;width:118px;height:118px;border:18px solid var(--gold);border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 12px #ffffff10}
+    .art-label{position:absolute;bottom:18px;left:20px;right:20px;display:flex;justify-content:space-between;color:#e5edf2;font-size:11px;letter-spacing:1.5px;text-transform:uppercase}
+    .statbar{background:#fff;box-shadow:0 12px 40px #15253512;position:relative;margin-top:-1px}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);padding:25px 0}
+    .stat{padding:0 24px;border-right:1px solid var(--line)}
+    .stat:last-child{border:0}
+    .stat strong{font-size:23px;color:var(--navy);display:block;line-height:1.2}
+    .stat span{font-size:12px;color:var(--muted)}
+    section{padding:82px 0}
+    .section-head{max-width:720px;margin-bottom:36px}
+    .section-head h2{font-size:clamp(28px,4vw,42px);line-height:1.15;letter-spacing:-1px;margin:10px 0 13px;color:var(--navy)}
+    .section-head p{color:var(--muted);margin:0}
+    .products{background:var(--paper)}
+    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .card{background:#fff;border:1px solid var(--line);padding:23px;min-height:176px;transition:.2s}
+    .card:hover{transform:translateY(-3px);box-shadow:0 15px 35px #172b3c12}
+    .icon{width:42px;height:42px;border:1px solid #e3c58f;color:#9b7133;display:grid;place-items:center;margin-bottom:17px}
+    .icon svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.7}
+    .card h3{font-size:16px;margin:0 0 7px;color:var(--navy)}
+    .card p{font-size:13px;color:var(--muted);margin:0}
+    .cap-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:start}
+    .cap-panel{background:var(--navy);color:#fff;padding:34px}
+    .cap-panel h3{font-size:23px;margin:0 0 18px}
+    .cap-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .cap-item{border-top:1px solid #ffffff28;padding-top:12px;color:#e1e8ed;font-size:13px}
+    .cap-item b{display:block;color:var(--gold);font-size:19px}
+    .process-list{list-style:none;padding:0;margin:20px 0 0}
+    .process-list li{padding:13px 0;border-bottom:1px solid var(--line);display:flex;gap:13px;align-items:center}
+    .num{width:28px;height:28px;border:1px solid #d8b77d;color:#946c32;display:grid;place-items:center;font-size:12px;font-weight:800;flex:none}
+    .process-list strong{font-size:14px}
+    .process-list small{display:block;color:var(--muted);font-size:12px}
+    .industries{background:var(--paper)}
+    .industry-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    .industry{padding:19px;background:#fff;border:1px solid var(--line);font-size:14px;font-weight:700;color:var(--navy)}
+    .industry small{display:block;font-weight:400;color:var(--muted);font-size:12px;margin-top:5px}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+    .about-box{background:linear-gradient(145deg,#172b3c,#0e1a26);padding:36px;color:#fff;position:relative;overflow:hidden}
+    .about-box:after{content:"D.A.";position:absolute;right:-5px;bottom:-45px;font-size:130px;font-weight:900;color:#ffffff0a;letter-spacing:-10px}
+    .about-box h3{font-size:25px;margin:0 0 13px}
+    .about-box p{color:#d1dbe2;font-size:14px;position:relative;z-index:1}
+    .about-copy p{color:var(--muted)}
+    .checklist{list-style:none;padding:0}
+    .checklist li{margin:10px 0;color:#394956;font-size:14px}
+    .checklist li:before{content:"✓";color:var(--green);font-weight:900;margin-right:10px}
+    .contact{background:var(--navy);color:#fff}
+    .contact .section-head h2{color:#fff}
+    .contact .section-head p{color:#c4d0d8}
+    .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:35px}
+    .contact-details{border:1px solid #ffffff28;padding:26px}
+    .contact-details h3{margin-top:0}
+    .contact-line{padding:13px 0;border-bottom:1px solid #ffffff20}
+    .contact-line small{display:block;color:#aebdc7;font-size:11px;text-transform:uppercase;letter-spacing:1px}
+    .contact-line a,.contact-line span{color:#fff;text-decoration:none;font-weight:600}
+    .formbox{background:#fff;color:var(--ink);padding:27px}
+    .formbox h3{margin:0 0 6px;color:var(--navy)}
+    .formbox p{margin:0 0 18px;color:var(--muted);font-size:13px}
+    label{display:block;font-size:12px;font-weight:700;margin:12px 0 5px}
+    input,textarea,select{width:100%;padding:12px;border:1px solid #d6dde2;border-radius:2px;font:inherit;font-size:14px;background:#fff}
+    textarea{min-height:95px;resize:vertical}
+    .formbox button{margin-top:15px;width:100%}
+    footer{background:#09131d;color:#aebbc5;padding:23px 0;font-size:12px}
+    footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .disclaimer{font-size:11px;color:#84939e;margin-top:16px}
+    @media(max-width:850px){
+      .navlinks{display:none;position:absolute;left:0;right:0;top:76px;background:var(--navy2);padding:18px 24px;flex-direction:column;align-items:flex-start}
+      .navlinks.open{display:flex}.menu{display:block}
+      .hero-grid,.cap-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+      .hero-grid{padding:65px 0}.hero-art{min-height:290px}.metal-card{height:260px}
+      .stats{grid-template-columns:repeat(2,1fr);gap:20px}.stat:nth-child(2){border:0}
+      .cards{grid-template-columns:repeat(2,1fr)}.industry-grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:520px){
+      .wrap{width:min(var(--max),calc(100% - 30px))}
+      .topbar .wrap{font-size:11px}
+      .hero-grid{gap:25px;padding:52px 0}
+      h1{letter-spacing:-1.3px}
+      section{padding:62px 0}
+      .stats{padding:20px 0}.stat{padding:0 12px}.stat strong{font-size:19px}
+      .cards{grid-template-columns:1fr 1fr;gap:9px}.card{padding:15px;min-height:160px}
+      .industry-grid{grid-template-columns:1fr 1fr}.industry{padding:14px;font-size:12px}
+      .cap-panel{padding:24px}.cap-list{grid-template-columns:1fr 1fr}
+      .contact-details,.formbox{padding:21px}
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap"><span>GIDC, Jamnagar, Gujarat, India</span><span>7984577809 &nbsp; | &nbsp; dametals1@gmail.com</span></div></div>
+  <header>
+    <nav class="wrap">
+      <a class="brand" href="#home" aria-label="D.A.Metals home">
+        <span class="mark">D</span><span><strong>D.A.METALS</strong><small>SHEET METAL COMPONENTS</small></span>
+      </a>
+      <div class="navlinks" id="navlinks">
+        <a href="#about">About</a><a href="#products">Products</a><a href="#capabilities">Capabilities</a><a href="#industries">Industries</a><a href="#contact">Contact</a>
+      </div>
+      <button class="menu" id="menu" aria-label="Open menu">MENU</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Jamnagar • Gujarat • India</div>
+          <h1>Precision Sheet Metal Components. Reliable Manufacturing.</h1>
+          <p>D.A.Metals manufactures custom pressed, stamped and sheet metal components for automotive, electrical and a wide range of industrial applications.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#contact">Request a quotation <span>→</span></a>
+            <a class="btn outline" href="https://wa.me/917984577809?text=Hello%20D.A.Metals%2C%20I%20would%20like%20to%20discuss%20a%20component%20manufacturing%20requirement.">WhatsApp us</a>
+          </div>
+          <div class="hero-note">Customer-die production • Repeat manufacturing orders • Enquiries from across India</div>
+        </div>
+        <div class="hero-art" aria-label="Abstract industrial metal component illustration">
+          <div class="metal-card"><div class="art-label"><span>Press formed components</span><span>D.A. / 01</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="statbar"><div class="wrap stats">
+      <div class="stat"><strong>0.4–3 mm</strong><span>Sheet thickness range</span></div>
+      <div class="stat"><strong>15–30 days</strong><span>Typical production lead time</span></div>
+      <div class="stat"><strong>300 × 200 mm</strong><span>Largest stated component size</span></div>
+      <div class="stat"><strong>5–15 lakh*</strong><span>Pieces/month, component-dependent</span></div>
+    </div></div>
+
+    <section class="products" id="products">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">What we manufacture</div><h2>Custom components for your production needs</h2><p>We manufacture components to customer drawings and requirements. Final feasibility depends on material, dimensions, tooling, production cycle and order quantity.</p></div>
+        <div class="cards">
+          <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 7h16v10H4zM8 7V4h8v3M8 17v3m8-3v3"/></svg></div><h3>Metal brackets</h3><p>Pressed and formed brackets for mounting and support applications.</p></article>
+          <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M5 5h14v14H5zM8 8h8v8H8z"/></svg></div><h3>Clips & clamps</h3><p>Custom retaining, fastening and holding components.</p></article>
+          <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg></div><h3>Washers</h3><p>Washer components manufactured to drawing and specification.</p></article>
+          <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM8 9h8M8 13h8"/></svg></div><h3>Mounting plates</h3><p>Flat and formed plates for equipment and assemblies.</p></article>
+          <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M5 4v16m14-16v16M5 8h14M5 16h14M9 8v8m6-8v8"/></svg></div><h3>Electrical terminals</h3><p>Custom metal terminals for electrical component applications.</p></article>
+          <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 7l8-4 8 4v10l-8 4-8-4zM4 7l8 4 8-4M12 11v10"/></svg></div><h3>Small metal covers</h3><p>Pressed covers and formed sheet metal parts.</p></article>
+          <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4zM8 6v12m8-12v12"/></svg></div><h3>Pressed metal fittings</h3><p>Production fittings and custom formed components.</p></article>
+          <article class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM8 8h8v8H8zM2 12h2m16 0h2"/></svg></div><h3>Custom components</h3><p>Parts manufactured against customer drawings and approved samples.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="capabilities">
+      <div class="wrap cap-grid">
+        <div>
+          <div class="section-head"><div class="eyebrow">Manufacturing capabilities</div><h2>Practical production capabilities for repeat orders</h2><p>Our manufacturing model is suited to customers with recurring component requirements and customer-provided dies. Longer-term tooling arrangements can also be discussed.</p></div>
+          <ul class="process-list">
+            <li><span class="num">01</span><span><strong>Power press / stamping</strong><small>Mechanical power press operations</small></span></li>
+            <li><span class="num">02</span><span><strong>Sheet metal cutting / shearing</strong><small>Sheet preparation for component production</small></span></li>
+            <li><span class="num">03</span><span><strong>Bending / press brake</strong><small>Forming according to component requirements</small></span></li>
+            <li><span class="num">04</span><span><strong>Assembly</strong><small>Assembly work where required by the order</small></span></li>
+          </ul>
+        </div>
+        <div class="cap-panel">
+          <div class="eyebrow">Current stated setup</div><h3>Equipment & production details</h3>
+          <div class="cap-list">
+            <div class="cap-item"><b>2 × 10T</b>Mechanical power presses</div>
+            <div class="cap-item"><b>1 × 20T</b>Mechanical power press</div>
+            <div class="cap-item"><b>15</b>Hand presses</div>
+            <div class="cap-item"><b>0.4–3 mm</b>Sheet thickness range</div>
+            <div class="cap-item"><b>300 × 200</b>Largest stated component size (mm)</div>
+            <div class="cap-item"><b>5–15 lakh</b>Pieces/month, subject to component feasibility</div>
+          </div>
+          <p class="disclaimer">Production capacity varies with component size, weight, die design and production cycle. Specifications are subject to review of drawings and samples.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="industries" id="industries">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Markets we serve</div><h2>Supporting manufacturers across industries</h2><p>We welcome enquiries from manufacturers whose component requirements match our processes and production capabilities.</p></div>
+        <div class="industry-grid">
+          <div class="industry">Automotive & auto components<small>Existing industry experience</small></div>
+          <div class="industry">Electrical components<small>Existing industry experience</small></div>
+          <div class="industry">Industrial machinery<small>Potential application area</small></div>
+          <div class="industry">Pumps & motors<small>Potential application area</small></div>
+          <div class="industry">Agricultural equipment<small>Potential application area</small></div>
+          <div class="industry">Solar equipment<small>Potential application area</small></div>
+          <div class="industry">HVAC & appliances<small>Potential application area</small></div>
+          <div class="industry">General engineering<small>Potential application area</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about-grid">
+        <div class="about-box"><div class="eyebrow">About D.A.Metals</div><h3>Your manufacturing partner for repeat component requirements.</h3><p>Based in GIDC, Jamnagar, Gujarat, D.A.Metals works with customers on custom sheet metal components, including repeat production using customer-provided dies.</p></div>
+        <div class="about-copy">
+          <div class="eyebrow">How we work</div><h2 style="font-size:32px;line-height:1.2;color:var(--navy)">From drawing review to production dispatch</h2>
+          <ul class="checklist">
+            <li>Review customer drawings, samples and specifications.</li>
+            <li>Assess tooling, material and production feasibility.</li>
+            <li>Quote per piece based on requirements.</li>
+            <li>Procure raw materials for approved orders.</li>
+            <li>Manufacture, inspect and arrange dispatch.</li>
+          </ul>
+          <p>Typical lead time is 15–30 days, subject to order specifications, material availability, tooling readiness and approval.</p>
+          <p><strong>Tooling:</strong> We primarily work with customer-provided dies. Use of D.A.Metals tooling can be discussed for suitable longer-term contracts.</p>
+          <p><strong>Quality:</strong> Basic inspection tools are available in-house. Specialised testing can be arranged through external facilities when required. D.A.Metals does not currently claim ISO or other quality certifications.</p>
+          <p><strong>Business registrations:</strong> GST registered and Udyam / MSME registered.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Start a conversation</div><h2>Have a component drawing or production requirement?</h2><p>Share your drawing, material, estimated quantity and target delivery schedule. Our team can review the requirement and discuss feasibility.</p></div>
+        <div class="contact-grid">
+          <div class="contact-details">
+            <h3>D.A.Metals</h3>
+            <div class="contact-line"><small>Phone / WhatsApp</small><a href="tel:+917984577809">+91 79845 77809</a></div>
+            <div class="contact-line"><small>Email</small><a href="mailto:dametals1@gmail.com">dametals1@gmail.com</a></div>
+            <div class="contact-line"><small>Factory</small><span>GIDC, Jamnagar, Gujarat, India</span></div>
+            <div class="contact-line"><small>Supply coverage</small><span>Enquiries from across India</span></div>
+            <p class="disclaimer">Commercial terms are confirmed against each approved requirement. Starting MOQ is generally around 1 lakh pieces, depending on component type.</p>
+          </div>
+          <div class="formbox">
+            <h3>Request a quotation</h3><p>This form opens an email draft addressed to D.A.Metals. No information is stored on this website.</p>
+            <form id="quoteForm">
+              <label for="name">Your name / company</label><input id="name" required placeholder="Name and company">
+              <label for="email">Your email</label><input id="email" type="email" required placeholder="name@company.com">
+              <label for="phone">Phone number</label><input id="phone" placeholder="Your contact number">
+              <label for="requirement">Component / requirement details</label><textarea id="requirement" required placeholder="Component type, material, thickness, quantity, drawing availability and delivery requirement"></textarea>
+              <button class="btn" type="submit">Prepare email enquiry →</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>© <span id="year"></span> D.A.Metals. All rights reserved.</span><span>Sheet Metal Components Manufacturer • Jamnagar, Gujarat, India</span></div></footer>
+
+  <script>
+    const menu=document.getElementById('menu'), links=document.getElementById('navlinks');
+    menu.addEventListener('click',()=>links.classList.toggle('open'));
+    links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('quoteForm').addEventListener('submit',e=>{
+      e.preventDefault();
+      const v=id=>document.getElementById(id).value.trim();
+      const subject=encodeURIComponent('Manufacturing enquiry for D.A.Metals');
+      const body=encodeURIComponent(
+        'Name / Company: '+v('name')+'\nEmail: '+v('email')+'\nPhone: '+v('phone')+
+        '\n\nRequirement:\n'+v('requirement')
+      );
+      window.location.href='mailto:dametals1@gmail.com?subject='+subject+'&body='+body;
+    });
+  </script>
+</body>
+</html>
